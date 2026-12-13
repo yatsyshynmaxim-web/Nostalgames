@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    color: #774D78;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.header {
+    border-bottom: 10px solid;
+    z-index: 3;
+    top: 0;
+    left: 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: fixed;
+    height: 100px;
+    width: 100%;
+    background-color: #B7D0CC;
+    padding: 3px 30px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+@keyframes colorchange {
+    0%, 20% {
+        border-color: #834a84;
+    }
+    25%, 45% {
+        border-color: rgb(63, 234, 239);
+    }
+    50%,75% {
+        border-color: rgb(255, 84, 84);
+    }
+    80%,100% {
+        border-color: #885689;
+    }
+}
+
+.circ {
+    margin-left: 5px;
+    border: 25px solid;
+    border-radius: 50%;
+    animation: colorchange 15s linear infinite;
+    border-color: #774D78;
+    transition: 0.3s ease;
+}
+.circ:hover {
+    cursor: pointer;
+    scale: 1.2;
+}
+.cr{
+    overflow-x: hidden;
+    padding: 10px;
+    gap: 10px;
+    align-self: center;
+    grid-template-columns: repeat(5, 1fr);
+    display: grid;
+    margin: 10px;
+    min-height: 600px;
+    width: calc(100% - 20px);
+    background-color: #AF8EB1;
+    border: 6px solid #774D78;
+}
+.mcr {
+    display: flex;
+    overflow: hidden;
+    margin: 10px;
+    width: calc(100% - 20px);
+    margin-top: 20px;
+    margin-bottom: 10px;
+    min-height: 25px;
+    border: 6px solid #774D78;
+    border-radius: 6px;
+}
+.banner {
+    width: 100%;
+}
+img {
+    display: block;
+    width: 100%;
+}
+.dirs {
+    margin-top: 30px;
+    text-align: center;
+}
+.productcard {
+    overflow: hidden;
+    max-width: 100%;
+    border-radius: 10px;
+    flex-direction: column;
+    display: flex;
+    justify-items: center;
+    z-index: 1;
+    min-height: 100px;
+    border: 10px solid;
+    background-color: aquamarine;
+    transition: 0.5s ease;
+}
+.buy {
+    font-size: 100%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 50px;
+    align-self: center;
+    background-color: azure;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+.productcard:hover {
+    z-index: 2;
+    scale: 1.05;
+    cursor: pointer;
+}
+.buy:hover {
+    color: azure;
+    background-color: #834a84;
+    cursor: pointer;
+}
+.buy::backdrop {
+    scale: 1.0;
+}
+.prodinfo {
+    text-align: center;
+    font-weight: bold;
+    margin: 2px;
+}
+.ps {
+    margin-left: 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 75%;
+}
+.foot {
+    font-weight: bold;
+    color: #B7D0CC;
+    height: 100px;
+    background-color: #774D78;
+    width: 100%;
+    margin-top: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 10px;
+}
